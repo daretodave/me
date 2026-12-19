@@ -22,9 +22,8 @@
       ]
     }
   ],
-  "build": {
-    "env": {
-      "HUGO_VERSION": "0.58.2"
-    }
-  }
+  "framework": null,
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": "public"
 }
